@@ -1,0 +1,156 @@
+/* Dark Theme Overrides for Hostel Management System */
+:root {
+    --dark-bg: #0b091a;
+    --side-bg: #14122d;
+    --gradient-bg: linear-gradient(135deg, #0b091a, #161432, #0b091a);
+    --card-bg: rgba(255, 255, 255, 0.05);
+    --text-color: #e0e0e0;
+    --primary-color: #6a11cb;
+    --secondary-color: #2575fc;
+    --accent: #00d2ff;
+}
+
+body {
+    background: var(--gradient-bg) !important;
+    background-attachment: fixed !important;
+    color: var(--text-color);
+    font-family: 'Outfit', 'Poppins', sans-serif;
+}
+
+.topbar,
+.navbar-header {
+    background: var(--side-bg) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.left-sidebar {
+    background: var(--side-bg) !important;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.page-wrapper {
+    background: transparent !important;
+}
+
+.container-fluid {
+    background: transparent !important;
+}
+
+.card {
+    background: var(--card-bg) !important;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4) !important;
+    color: var(--text-color);
+    margin-bottom: 30px;
+}
+
+.card-title,
+.page-title {
+    color: #fff !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.5px;
+}
+
+.text-dark {
+    color: #fff !important;
+}
+
+.text-muted {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.form-control,
+.custom-select {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #fff !important;
+    border-radius: 12px !important;
+    padding: 12px 15px !important;
+}
+
+.form-control:focus {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: var(--primary-color) !important;
+    box-shadow: 0 0 15px rgba(106, 17, 203, 0.3) !important;
+}
+
+.btn-primary {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color)) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    padding: 10px 25px !important;
+    font-weight: 600 !important;
+    transition: 0.3s !important;
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(106, 17, 203, 0.4) !important;
+}
+
+.sidebar-link {
+    color: rgba(255, 255, 255, 0.6) !important;
+    border-radius: 10px !important;
+    margin: 5px 15px !important;
+    transition: 0.3s !important;
+}
+
+.sidebar-link.active,
+.sidebar-link:hover {
+    background: linear-gradient(to right, rgba(106, 17, 203, 0.2), rgba(37, 117, 252, 0.2)) !important;
+    color: #fff !important;
+    border-left: 4px solid var(--primary-color) !important;
+}
+
+.sidebar-link i {
+    color: var(--accent) !important;
+}
+
+.table {
+    color: var(--text-color) !important;
+}
+
+.table thead th {
+    background: rgba(0, 0, 0, 0.3) !important;
+    border: none !important;
+    color: #fff !important;
+}
+
+.table td {
+    border-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Glassmorphism for Modals */
+.modal-content {
+    background: rgba(20, 18, 45, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 25px;
+    color: #fff;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--dark-bg);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary-color);
+    border-radius: 10px;
+}
+
+/* Custom Logo Class */
+.elite-logo {
+    font-weight: 800;
+    font-size: 1.5rem;
+    background: linear-gradient(to right, #fff, var(--accent));
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
